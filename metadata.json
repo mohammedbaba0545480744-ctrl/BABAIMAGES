@@ -1,0 +1,5 @@
+{
+  "name": "MailSnap AI",
+  "description": "An AI-powered email design studio that generates professional marketing emails and hero images from a single prompt, allowing instant export to high-quality PNG.",
+  "requestFramePermissions": []
+}
